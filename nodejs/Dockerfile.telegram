@@ -1,0 +1,40 @@
+
+FROM node:22-bookworm-slim AS builder
+
+WORKDIR /build
+
+COPY core/package.json core/package-lock.json ./core/
+COPY core/frontend/vuejs/package.json core/frontend/vuejs/package-lock.json ./core/frontend/vuejs/
+COPY core ./core
+
+WORKDIR /build/core
+RUN npm ci --omit=optional && npm run build
+
+WORKDIR /build
+COPY telegram/package.json telegram/package-lock.json ./telegram/
+COPY telegram ./telegram
+
+WORKDIR /build/telegram
+RUN npm ci --omit=optional && npm run build && npm prune --omit=dev
+
+WORKDIR /build/core
+RUN npm prune --omit=dev
+
+FROM node:22-bookworm-slim
+
+WORKDIR /app
+
+COPY --from=builder /build/telegram/dist ./dist
+COPY --from=builder /build/telegram/package.json ./package.json
+COPY --from=builder /build/telegram/node_modules ./node_modules
+
+COPY --from=builder /build/core/package.json /core/package.json
+COPY --from=builder /build/core/dist /core/dist
+COPY --from=builder /build/core/node_modules /core/node_modules
+
+ENV PORT=5000
+ENV NODE_ENV=production
+
+EXPOSE $PORT
+
+CMD ["node", "dist/index.js"]

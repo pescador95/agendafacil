@@ -1,0 +1,12 @@
+@import '../../../../node_modules/toastify-js/src/toastify.css';
+@import 'theme.css';
+@import 'base.css';
+@import 'components.css';
+@import '@/agendafacil/assets/styles/theme.css';
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}

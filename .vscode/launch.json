@@ -1,0 +1,64 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Remote JVM Debug",
+            "type": "java",
+            "request": "attach",
+            "hostName": "localhost",
+            "port": "5005",
+            "projectName": "agendafacil"
+        },
+        {
+            "name": "Frontend Chrome Debug",
+            "type": "pwa-chrome",
+            "request": "launch",
+            "url": "http://test.localhost:5173",
+            "webRoot": "${workspaceFolder}/nodejs/frontend/src",
+            "breakOnLoad": true,
+            "sourceMaps": true
+        },
+        {
+            "name": "Frontend Edge Debug",
+            "type": "pwa-msedge",
+            "request": "launch",
+            "url": "http://test.localhost:5173",
+            "webRoot": "${workspaceFolder}/nodejs/frontend/src",
+            "breakOnLoad": true,
+            "sourceMaps": true
+        },
+        {
+            "name": "Telegram API Debug",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "${workspaceFolder}/nodejs/core/node_modules/.bin/nodemon",
+            "program": "${workspaceFolder}/nodejs/telegram/index.js",
+            "restart": true,
+            "console": "integratedTerminal",
+            "runtimeArgs": [
+                "--inspect=9230"
+            ],
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "WhatsApp API Debug",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "${workspaceFolder}/nodejs/core/node_modules/.bin/nodemon",
+            "program": "${workspaceFolder}/nodejs/whatsapp/index.js",
+            "restart": true,
+            "console": "integratedTerminal",
+            "runtimeArgs": [
+                "--inspect=9231"
+            ],
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+    ]
+}

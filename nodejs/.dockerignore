@@ -1,0 +1,20 @@
+# Dependências
+**/node_modules
+
+# Artefatos gerados
+**/dist
+**/coverage
+**/.vite
+**/*.tsbuildinfo
+
+# Caches
+**/.eslintcache
+**/.prettiercache
+
+# Configurações locais
+**/.env
+**/.env.*
+**/.idea
+**/.continue
+
+/whatsapp/data/

@@ -1,0 +1,37 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: whatsapp-deployment
+  labels:
+    app: agendafacil-whatsapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: agendafacil-whatsapp
+  template:
+    metadata:
+      labels:
+        app: agendafacil-whatsapp
+    spec:
+      containers:
+        - name: agendafacil-whatsapp
+          image: pescador95/agendafacil:whatsapp
+          ports:
+            - containerPort: 4000
+          resources:
+            limits:
+              memory: "512Mi"
+          env:
+            - name: WHATSAPP_PORT
+              value: "4000"
+            - name: QUARKUS_BASEURL
+              value: "http://backend-service:3000"
+          volumeMounts:
+            - name: whatsapp-session
+              mountPath: /app/data
+      volumes:
+        - name: whatsapp-session
+          persistentVolumeClaim:
+            claimName: whatsapp-session-pvc

@@ -1,0 +1,97 @@
+#Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+.flattened-pom.xml
+.apt_generated_tests
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ
+.idea
+*.ipr
+*.iml
+*.iws
+
+# NetBeans
+nb-configuration.xml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/launch.json
+.factorypath
+
+# OSX
+.DS_Store
+
+# Vim
+*.swp
+*.swo
+
+# patch
+*.orig
+*.rej
+
+# Local environment
+.credentials.json
+tokens
+*.env
+*.env.dev
+*.env.prod
+exported_variables.txt
+
+# Quarkus
+.quarkus
+quarkus.log*
+
+#Database files
+node_modules
+
+#keys
+*.key
+*.pub
+*.pem
+
+#volumes
+lgtm_data
+loki-data 
+tempo-data
+
+configs-data
+db/data/**
+
+#Swagger OpenAPI
+openapi
+
+
+update-deps.log
+update-deps-force.log
+
+# Modernizer runtime artifacts
+.tsupgrader/
+
+# Node.js dependencies and generated files
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+*.tsbuildinfo
+
+# Editor caches
+**/.eslintcache
+**/.prettiercache
+
+# JVM crash reports
+hs_err_pid*.log
+
+# Local experimental files
+/temp/
+
+# continue
+.continue/

@@ -1,0 +1,45 @@
+{
+  "type": "module",
+  "name": "agendafacil-api-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Agenda Facil API - Whatsapp Bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npm --prefix ../core run build && tsc -p tsconfig.json",
+    "start": "npm run build && node dist/index.js",
+    "dev": "npm run build && nodemon dist/index.js --allow-group-messages",
+    "test": "npm run build && node dist/test/runtime.test.js"
+  },
+  "keywords": [
+    "agenda",
+    "facil",
+    "api",
+    "whatsapp",
+    "bot",
+    "javascript",
+    "nodejs",
+    "whatsapp-web.js"
+  ],
+  "author": "pescador95",
+  "license": "ISC",
+  "dependencies": {
+    "@agendafacil/core": "file:../core",
+    "@whiskeysockets/baileys": "^7.2.0",
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/qrcode-terminal": "^0.12.2",
+    "nodemon": "^3.1.14",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "minimatch": "11.0.12"
+  }
+}

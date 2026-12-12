@@ -1,0 +1,11 @@
+*
+!frontend/
+!core/
+!backend/
+!target/*-runner
+!target/*-runner.jar
+!target/lib/*
+!*/package.json
+!*/package-lock.json
+!nodejs/**
+!shared/**

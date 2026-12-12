@@ -1,0 +1,25 @@
+# Normalize text files to LF in the repository.
+* text=auto eol=lf
+
+# Windows PowerShell scripts.
+*.ps1 text eol=crlf
+
+# Windows command scripts.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Keep binary files unchanged.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.jar binary
+*.class binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

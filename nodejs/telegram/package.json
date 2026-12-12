@@ -1,0 +1,37 @@
+{
+  "type": "module",
+  "name": "agendafacil-api-telegram-bot",
+  "version": "1.0.0",
+  "description": "Agenda Facil API - Telegram Bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npm --prefix ../core run build && tsc -p tsconfig.json",
+    "start": "npm run build && node dist/index.js",
+    "dev": "npm run build && nodemon dist/index.js",
+    "test": "npm run build && node dist/test/runtime.test.js"
+  },
+  "keywords": [
+    "agenda",
+    "facil",
+    "api",
+    "telegram",
+    "bot",
+    "javascript",
+    "nodejs",
+    "node-telegram-bot-api"
+  ],
+  "author": "pescador95",
+  "license": "ISC",
+  "dependencies": {
+    "@agendafacil/core": "file:../core",
+    "node-telegram-bot-api": "^2.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "nodemon": "^3.1.14",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "minimatch": "11.0.12"
+  }
+}

@@ -1,0 +1,101 @@
+:root {
+
+    --border-default: rgba(0, 0, 0, 0.23);
+    --border-hover: rgba(0, 0, 0, 0.3);
+    --border-error: rgba(229, 57, 53, 0.7);
+
+    --box-shadow: rgba(229, 57, 53, 0.3);
+    --box-shadow-hover: rgba(0, 0, 0, 0.1);
+    --box-shadow-error: 0 0 0 2px rgba(218, 6, 6, 0.3);
+
+    --modal-box-shadow: rgba(0, 0, 0, 0.2);
+
+    --btn-clear-bg: #f5f5f5;
+    --btn-clear-bg-hover: #dddddd;
+    --btn-clear-color: var(--color-secondary-hover);
+    --btn-clear-color-hover: #222222;
+
+
+    --color-danger: #da0606;
+    --color-danger-hover: #ae0505;
+
+    --color-required: #e53935;
+
+    --color-success: #16a34a;
+    --color-success-dark: #12873c;
+
+    --color-warning: #facc15;
+    --color-warning-dark: #d4b50f;
+
+    --color-info: #0ea5e9;
+    --color-info-dark: #0b8aca;
+
+    --color-white: #ffffff;
+    --color-white-off: #fff;
+
+    --color-grey-100: #f5f5f5;
+    --color-grey-500: #ccc;
+    --color-grey-600: #aaa;
+    --color-grey-700: #999;
+    --color-grey-900: #333;
+
+    --color-ice: #f0f0f0;
+
+    --color-background: var(--color-white);
+    --color-surface: var(--color-ice);
+    --color-border: var(--color-grey-500);
+    --color-text: var(--color-grey-900);
+    --color-text-placeholder: #7a7a7a;
+    --color-label: rgba(0, 0, 0, 0.6);
+
+    --font-family-base: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+    --font-size-sm: 13px;
+    --font-size-base: 15px;
+    --font-size-md: 18px;
+    --font-size-lg: 20px;
+    --font-size-xl: 24px;
+    --font-size-xxl: 32px;
+    --font-weight-medium: 500;
+    --font-weight-bold: bold;
+
+    --input-height: 42px;
+    --input-padding: 0 12px;
+    --input-border: var(--border-default);
+    --input-border-radius: var(--radius-sm);
+    --input-bg: var(--color-white);
+    --input-text: var(--text-primary);
+    --input-focus-border: var(--color-primary);
+    --input-focus-shadow: rgba(6, 98, 218, 0.2);
+    --input-error-border: var(--color-danger);
+    --input-error-shadow: var(--box-shadow);
+
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xs: 4px;
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+
+    --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-light: rgba(0, 0, 0, 0.15);
+
+    --sidebar-hover: #cce7ff;
+    --sidebar-hover-text: #0066cc;
+    --sidebar-active: #3399ff;
+
+    --text-default: #272727;
+    --text-primary: var(--text-default);
+    --text-secondary: #333333;
+
+    --table-row-hover: #e0f2ff;
+
+    --toast-success: linear-gradient(to right, #00b09b, #96c93d);
+    --toast-error: linear-gradient(to right, #ff5f6d, #ffc371);
+    --toast-info: linear-gradient(to right, #3498db, #2980b9);
+
+    --transition-fast: 0.2s ease;
+    --transition-medium: 0.3s ease;
+    --transition-slow: 0.25s ease;
+}

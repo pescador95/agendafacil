@@ -1,0 +1,18 @@
+:root.agendafacil, :root.admin {
+
+    --color-primary: #0662da;
+    --color-primary-hover: #054cae;
+    --color-primary-light: #e6f0ff;
+    --color-primary-dark: #0548b8;
+
+    --color-secondary: #64748b;
+    --color-secondary-hover: #666;
+}
+
+:root.admin {
+    --color-primary: #0662da;
+    --color-primary-hover: #054cae;
+
+    --color-secondary: #64748b;
+    --color-secondary-hover: #666;
+}

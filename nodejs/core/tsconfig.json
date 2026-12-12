@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
+    "outDir": "dist",
+    "declaration": true,
+    "sourceMap": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "noEmitOnError": true
+  },
+  "include": [
+    "config/**/*.ts",
+    "endpoints/**/*.ts",
+    "handlers/**/*.ts",
+    "index.ts",
+    "test/**/*.ts",
+    "telemetry.ts",
+    "utils/**/*.ts",
+    "webhooks/**/*.ts",
+    "whatsapp/**/*.ts"
+  ],
+  "exclude": [
+    "dist",
+    "node_modules",
+    "frontend"
+  ]
+}
